@@ -20,16 +20,12 @@ The dataset was inspected for missing values, duplicate records, incorrect data 
 
 | Tool | Purpose |
 |---|---|
-| Python | Data analysis and preprocessing |
+
 | Pandas | Data cleaning and manipulation |
 | NumPy | Numerical operations |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
 | Jupyter Notebook | Python development and EDA |
-| PostgreSQL / MySQL / SQL Server | Database management and SQL analysis |
+|  MySQL | Database management and SQL analysis |
 | Power BI | Interactive dashboard development |
-| Gamma AI | Presentation creation |
-| MS Excel | Data inspection and reporting |
 
 ## 4. Project Workflow / Steps
 
