@@ -70,8 +70,3 @@ The analysis helped identify meaningful patterns and trends within the dataset.
 - Used SQL queries to extract business insights.
 - Developed an interactive Power BI dashboard.
 
-**Abdul Minhaz**
-
-
-
-⭐ If you find this project useful, feel free to explore the repository and share your feedback.
