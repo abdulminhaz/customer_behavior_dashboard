@@ -10,22 +10,18 @@ A final analytical report and presentation were also prepared to communicate the
 
 ## 2. Dataset
 
-- **Dataset Source:
-- **File Format: CSV 
-- **Purpose: Analyze trends, patterns, and relationships within the dataset.
+- Dataset Source
+- File Format: CSV 
+- Purpose: Analyze trends, patterns, and relationships within the dataset.
 
 The dataset was inspected for missing values, duplicate records, incorrect data types, and inconsistencies before analysis.
 
 ## 3. Tools & Technologies
 
-| Tool | Purpose |
-|---|---|
+--VS Code 
+--My SQL 
+--Power BI 
 
-| Pandas | Data cleaning and manipulation |
-| NumPy | Numerical operations |
-| Jupyter Notebook | Python development and EDA |
-|  MySQL | Database management and SQL analysis |
-| Power BI | Interactive dashboard development |
 
 ## 4. Project Workflow / Steps
 
